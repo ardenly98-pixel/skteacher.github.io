@@ -1,5 +1,13 @@
 [
   {
+    "id": "vicotool",
+    "board": "앱/도구",
+    "category": "바이브 코딩",
+    "title": "바이브코딩 보조 도구「VicoTool」",
+    "description": "바이브코딩 작업에 필요한 프롬프트 복사와 화면 캡처를 빠르게 도와주는 Windows용 작업 보조 도구입니다.",
+    "link": "https://drive.google.com/drive/folders/1q4xitBUiUL1jW6AzdTo0ia64b3G0jOrG?usp=drive_link"
+  },
+  {
     "id": "pdf-topic-splitter",
     "board": "앱/도구",
     "category": "노트북LM",
